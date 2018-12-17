@@ -2,11 +2,11 @@
 
 This save frame stores information about this version of the NEX standard, including NEX version and date of release.
 
-| Field | Schema | Necessity |
-| ----- | ------ | --------- |
-| Sf_category | NEX_information | Required |
-| Format_version | float | Required |
-| Format_date | date | Required |
+| Field | Schema | Necessity | Description |
+| ----- | ------ | --------- | ----------- |
+| Sf_category | NEX_information | Required | NMR-STAR Save Frame Category |
+| Format_version | float | Required | version number for this schema definition |
+| Format_date | date | Required | date that this version was defined |
 
 ```
 save_NEX_format_information
