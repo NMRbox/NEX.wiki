@@ -9,8 +9,8 @@ This save frame stores information about ...
 | Software_ID | date | Optional | unique integer identifier <BR>    Gryk notes.  Is ID optional?  |
 | Software_name | string | Optional | common name of software <BR>  Gryk notes.  Name appears redundant to software save frame. |
 | Experiment_name | string | Required | arbitrary name of experiment |
-| Dimension_count | positive integer | Required | number of dimensions |
-| Aux_dimension_count | positive integer | Optional | number of auxiliary dimensions |
+| Layout_dimension_count | positive integer | Required | number of dimensions |
+| Layout_aux_dimension_count | positive integer | Optional | number of auxiliary dimensions |
 | Layout_hypercomplex_component_type | enum | Required | full, partial ? |
 | Layout_transient_type | enum | Required | uniform, non-uniform ? |
 | Expt_quadrature_class | enum | Required | ? |
@@ -55,7 +55,7 @@ save_FID_sampling
 
 
     _FID_sampling.Experiment_name                          HN-HSQC
-    _FID_sampling.Dimension_count                          2                                                
+    _FID_sampling.Layout_dimension_count                   2                                                
     _FID_sampling.Layout_hypercomplex_component_type       full                                            
     _FID_sampling.Layout_transient_type                    uniform                                         
     _FID_sampling.Expt_quadrature_class                    na                                              
