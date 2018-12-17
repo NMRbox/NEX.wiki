@@ -17,7 +17,7 @@ This save frame stores information about ...
 | FID_sampling_base | Loop | Required | table of key-value pairs for dimensions |
 | Schedule | Loop | Required | table of fids in schedule |
 
-## <A>Fid_sampling_base</A> Loop 
+## Fid_sampling_base Loop 
 
 This save frame stores information about ...
 
@@ -28,7 +28,7 @@ This save frame stores information about ...
 | Parameter_value | string | Required | value for the parameter |
 | Param_tag | string | Required | arbitrary tag for the parameter |
 
-## <A>schedule</A> Loop
+## Schedule Loop
 
 This save frame stores information about …
 
