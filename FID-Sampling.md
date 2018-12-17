@@ -9,7 +9,8 @@ This save frame stores information about ...
 | Software_ID | date | Optional | unique integer identifier <BR>    Gryk notes.  Is ID optional?  |
 | Software_name | string | Optional | common name of software <BR>  Gryk notes.  Name appears redundant to software save frame. |
 | Experiment_name | string | Required | arbitrary name of experiment |
-| Dimension_count | positive integer | Required | number of independent dimensions of incremented time delays |
+| Dimension_count | positive integer | Required | number of dimensions |
+| Aux_dimension_count | positive integer | Optional | number of auxiliary dimensions |
 | Layout_hypercomplex_component_type | enum | Required | full, partial ? |
 | Layout_transient_type | enum | Required | uniform, non-uniform ? |
 | Expt_quadrature_class | enum | Required | ? |
@@ -35,10 +36,13 @@ This save frame stores information about …
 | Field | Schema | Necessity | Description |
 | ----- | ------ | --------- | ----------- |
 | FID_ID | positive integer | Required | Unique Integer ID for each FID |
-| Time_index_dim2 | integer | Required | Time indel for dim 2. Multiply by FID_sampling_base->time_multiplier |
-| Phase_index_dim2 | integer | Required | Phase indel for dim 2. Multiply by FID_sampling_base->phasee_multiplier |
+| Proc_FID_ID | positive integer | Optional | Unique Integer ID for ?? |
+| Time_index_dimX | integer | Required | Time indel for dimensions. Multiply by FID_sampling_base->time_multiplier |
+| Phase_index_dimX | integer | Required | Phase indel for dimensions. Multiply by FID_sampling_base->phasee_multiplier |
+| AuxA_index | integer | Optional | Increment for Auxiliary axes |
 | Transient_count | integer | Required | Number of repeated scans (transients) in this recorded FID |
 | FID_weight | float | Required | Arbitrary weighting of FID |
+| Gap_schedule_dim1 | loop | Optional | Gap Schedule for direct dimension |
 
 ```
 save_FID_sampling
