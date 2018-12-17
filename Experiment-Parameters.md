@@ -9,6 +9,8 @@ This save frame stores information about ...
 | Name | string | Required | arbitrary name |
 | NMR_experiment_file | Loop | Required | file information |
 
+## Experiment File (Optional)
+
 This save frame stores information about ...
 
 | Field | Schema | Necessity | Description |
