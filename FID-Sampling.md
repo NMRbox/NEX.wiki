@@ -28,7 +28,7 @@ This save frame stores information about ...
 | Parameter_value | string | Required | value for the parameter |
 | Param_tag | string | Required | arbitrary tag for the parameter |
 
-## <A>Schedule</A> Loop
+## <A>schedule</A> Loop
 
 This save frame stores information about …
 
