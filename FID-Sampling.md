@@ -42,8 +42,9 @@ This save frame stores information about …
 | AuxA_index | integer | Optional | Increment for Auxiliary axes |
 | Transient_count | integer | Required | Number of repeated scans (transients) in this recorded FID |
 | FID_weight | float | Required | Arbitrary weighting of FID |
-| Gap_schedule_dim1 | loop | Optional | Gap Schedule for direct dimension |
+| Gap_schedule_dim1 | Loop | Optional | Gap Schedule for direct dimension |
 
+## Minimal Example
 ```
 save_FID_sampling
 
