@@ -8,12 +8,12 @@ This save frame stores information about ...
 | ID | integer | Required | unique integer identifier |
 | Software_ID | date | Optional | unique integer identifier <BR>    Gryk notes.  Is ID optional?  |
 | Software_name | string | Optional | common name of software <BR>  Gryk notes.  Name appears redundant to software save frame. |
-| Experiment_name | string | Optional | arbitrary name of experiment |
+| Experiment_name | string | Required | arbitrary name of experiment |
 | Dimension_count | positive integer | Required | number of independent dimensions of incremented time delays |
 | Layout_hypercomplex_component_type | enum | Required | full, partial ? |
 | Layout_transient_type | enum | Required | uniform, non-uniform ? |
-| Expt_quadrature_class | enum | Optional | ? |
-| Expt_redfield_trick | enum | Optional | ? |
+| Expt_quadrature_class | enum | Required | ? |
+| Expt_redfield_trick | enum | Required | ? |
 | FID_sampling_base | Loop | Required | table of key-value pairs for dimensions |
 | Schedule | Loop | Required | table of fids in schedule |
 
