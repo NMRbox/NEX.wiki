@@ -14,8 +14,31 @@ This save frame stores information about ...
 | Layout_transient_type | enum | Required | uniform, non-uniform ? |
 | Expt_quadrature_class | enum | Optional | ? |
 | Expt_redfield_trick | enum | Optional | ? |
-| FID_Sampling_base | Loop | Required | table of key-value pairs for dimensions |
+| FID_sampling_base | Loop | Required | table of key-value pairs for dimensions |
 | Schedule | Loop | Required | table of fids in schedule |
+
+## <A>Fid_sampling_base</A> Loop 
+
+This save frame stores information about ...
+
+| Field | Schema | Necessity | Description |
+| ----- | ------ | --------- | ----------- |
+| Spectral_dim | ID | Required | ID for the spectral dimension |
+| Parameter | enum | Required | One of the allowed parameters describing the spectral layout |
+| Parameter_value | string | Required | value for the parameter |
+| Param_tag | string | Required | arbitrary tag for the parameter |
+
+## <A>Schedule</A> Loop
+
+This save frame stores information about …
+
+| Field | Schema | Necessity | Description |
+| ----- | ------ | --------- | ----------- |
+| FID_ID | positive integer | Required | Unique Integer ID for each FID |
+| Time_index_dim2 | integer | Required | Time indel for dim 2. Multiply by FID_sampling_base->time_multiplier |
+| Phase_index_dim2 | integer | Required | Phase indel for dim 2. Multiply by FID_sampling_base->phasee_multiplier |
+| Transient_count | integer | Required | Number of repeated scans (transients) in this recorded FID |
+| FID_weight | float | Required | Arbitrary weighting of FID |
 
 ```
 save_FID_sampling
