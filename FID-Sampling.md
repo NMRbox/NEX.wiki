@@ -2,20 +2,20 @@
 
 This save frame stores information about ...
 
-| Field | Schema | Necessity |
-| ----- | ------ | --------- |
-| Sf_category | FID_sampling | Required |
-| ID | integer | Required |
-| Software_ID | date | Optional |     Gryk notes.  Is ID optional?  
-| Software_name | string | Optional |   Gryk notes.  Name is redundant to software save frame.
-| Experiment_name | string | Optional |
-| Dimension_count | positive integer | Required |
-| Layout_hypercomplex_component_type | enum | Required |
-| Layout_transient_type | enum | Required |
-| Expt_quadrature_class | enum | Optional |
-| Expt_redfield_trick | enum | Optional |
-| FID_Sampling_base | Loop | Required |
-| Schedule | Loop | Required |
+| Field | Schema | Necessity | Description |
+| ----- | ------ | --------- | ----------- |
+| Sf_category | FID_sampling | Required | NMR-STAR Save Frame Category |
+| ID | integer | Required | unique integer identifier |
+| Software_ID | date | Optional | unique integer identifier <BR>    Gryk notes.  Is ID optional?  |
+| Software_name | string | Optional | common name of software <BR>  Gryk notes.  Name appears redundant to software save frame. |
+| Experiment_name | string | Optional | arbitrary name of experiment |
+| Dimension_count | positive integer | Required | number of independent dimensions of incremented time delays |
+| Layout_hypercomplex_component_type | enum | Required | full, partial ? |
+| Layout_transient_type | enum | Required | uniform, non-uniform ? |
+| Expt_quadrature_class | enum | Optional | ? |
+| Expt_redfield_trick | enum | Optional | ? |
+| FID_Sampling_base | Loop | Required | table of key-value pairs for dimensions |
+| Schedule | Loop | Required | table of fids in schedule |
 
 ```
 save_FID_sampling
