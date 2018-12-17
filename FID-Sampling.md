@@ -46,7 +46,7 @@ This save frame stores information about …
 | FID_weight | float | Required | Arbitrary weighting of FID |
 | Gap_schedule_dim1 | Loop | Optional | Gap Schedule for direct dimension |
 
-## Gap Schedule Loop (Optional)
+## Gap-schedule Loop (Optional)
 
 This save frame stores information about …
 
