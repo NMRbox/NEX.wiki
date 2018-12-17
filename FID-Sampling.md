@@ -18,8 +18,9 @@ This save frame stores information about ...
 | Expt_redfield_trick | enum | Required | ? |
 | FID_sampling_base | Loop | Required | table of key-value pairs for dimensions |
 | Schedule | Loop | Required | table of fids in schedule |
+| Gap_schedule | Loop | Optional | table of gap schedules for direct dimension |
 
-## Fid_sampling_base Loop 
+## Fid_sampling_base Loop (Required)
 
 This save frame stores information about ...
 
@@ -30,7 +31,7 @@ This save frame stores information about ...
 | Parameter_value | string | Required | value for the parameter |
 | Param_tag | string | Required | arbitrary tag for the parameter |
 
-## Schedule Loop
+## Schedule Loop (Required)
 
 This save frame stores information about …
 
@@ -44,6 +45,17 @@ This save frame stores information about …
 | Transient_count | integer | Required | Number of repeated scans (transients) in this recorded FID |
 | FID_weight | float | Required | Arbitrary weighting of FID |
 | Gap_schedule_dim1 | Loop | Optional | Gap Schedule for direct dimension |
+
+## Gap Schedule Loop (Optional)
+
+This save frame stores information about …
+
+| Field | Schema | Necessity | Description |
+| ----- | ------ | --------- | ----------- |
+| Name | string | Required | Arbitrary name |
+| Ordinal | positive integer | sequence of bursts |
+| Time_point_start | positive integer | beginning of burst |
+| Time_point_end | positive integer | end of burst |
 
 ## Minimal Example
 ```
