@@ -9,6 +9,7 @@ This save frame stores information about ...
 | Software_ID | date | Optional | unique integer identifier <BR>    Gryk notes.  Is ID optional?  |
 | Software_name | string | Optional | common name of software <BR>  Gryk notes.  Name appears redundant to software save frame. |
 | Experiment_name | string | Required | arbitrary name of experiment |
+| NMR_spec_expt_ID | integer | Optional | experiment ID from spectrometer |
 | Layout_dimension_count | positive integer | Required | number of dimensions |
 | Layout_aux_dimension_count | positive integer | Optional | number of auxiliary dimensions |
 | Layout_hypercomplex_component_type | enum | Required | full, partial ? |
