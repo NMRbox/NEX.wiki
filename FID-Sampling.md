@@ -22,7 +22,7 @@ This save frame stores information about the software used to generate the sampl
 
 ## Fid_sampling_base Loop (Required)
 
-This save frame stores information about ...
+This loop stores information about ...
 
 | Field | Schema | Necessity | Description |
 | ----- | ------ | --------- | ----------- |
@@ -33,7 +33,7 @@ This save frame stores information about ...
 
 ## Schedule Loop (Required)
 
-This save frame stores information about …
+This loop stores information about …
 
 | Field | Schema | Necessity | Description |
 | ----- | ------ | --------- | ----------- |
@@ -49,7 +49,7 @@ This save frame stores information about …
 
 ## Gap_schedule Loop (Optional)
 
-This save frame stores information about …
+This loop stores information about data points in a FID with no data.
 
 | Field | Schema | Necessity | Description |
 | ----- | ------ | --------- | ----------- |
