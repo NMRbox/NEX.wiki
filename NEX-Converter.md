@@ -31,3 +31,37 @@ This loop stores information about ...
 | Field | Schema | Necessity | Description |
 | ----- | ------ | --------- | ----------- |
 | Task | string | Required | Description of the task which software accomplished |
+
+```
+save_NEX_converter
+
+    _Software.Sf_category                              software                                        
+    _Software.Type                                    'schedule converter'                              
+    _Software.ID                                       1                                                 
+    _Software.Name                                    'NUS schedule converter'                 
+    _Software.Version                                  0.7                                               
+    _Software.DOI                                      na                                               
+    _Software.Details                                 
+;
+Text field used to report additional information relevant to the software.
+;                              
+                              
+
+    loop_                                                                                               
+        _Vendor.Name                                                                                        
+        _Vendor.Address                                                                                     
+        _Vendor.Electronic_address                                                                                                                                                          
+
+        'John - Example' 'Example.org' 'john@example.org' 
+                                                
+    stop_                                                                                               
+
+    loop_                                                                                               
+        _Task.Task                                                                                                                                                                           
+
+        'Convert NUS schedules into NMR-STAR standardized format' 
+                                              
+    stop_                                                                                               
+
+save_
+```
