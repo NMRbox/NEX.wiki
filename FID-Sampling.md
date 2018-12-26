@@ -1,6 +1,6 @@
 # FID Sampling (Required)
 
-This save frame stores information about ...
+This save frame stores information about the software used to generate the sample schedule, the layout of the full set of experimental data collected, and specific data collection techniques used.
 
 | Field | Schema | Necessity | Description |
 | ----- | ------ | --------- | ----------- |
