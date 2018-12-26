@@ -6,3 +6,6 @@
       * [Gap Schedule](FID-Sampling#gap_schedule-loop-optional)
    * [Experiment Parameters](Experiment-Parameters)
       * [Experiment File](Experiment-Parameters#experiment-file-optional)
+   * [Sample Schedule Analysis](Sample-Schedule-Analysis)
+   * [NEX Converter](NEX-Converter)
+   * [Schedule Generator](Schedule-Generator)
