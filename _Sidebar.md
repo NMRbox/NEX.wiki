@@ -7,6 +7,7 @@
    * [Experiment Parameters](Experiment-Parameters)
       * [Experiment File](Experiment-Parameters#experiment-file-optional)
    * [Sample Schedule Analysis](Sample-Schedule-Analysis)
+      * [Schedule Analysis](Sample-Schedule-Analysis#schedule-analysis-required)
    * [NEX Converter](NEX-Converter)
       * [Vendor](NEX-Converter#vendor-optional)
       * [Task](NEX-Converter#task-optional)
