@@ -8,6 +8,8 @@ This save frame stores information about ...
 | ID | integer | Required | unique integer identifier |
 | Name | string | Required | arbitrary name |
 | NMR_experiment_file | Loop | Required | file information |
+| Schedule_table_data_org | Loop | Optional | Schedule information |
+| Spectral_param | Loop | Optional | Spectral instance information |
 
 ## Experiment File (Optional)
 
@@ -26,3 +28,21 @@ This save frame stores information about ...
 | Compression_algorithm | string | Required | Compression algorithm for file |
 | Details | string | Required | Additional details |
 
+## Schedule Table Data (Optional)
+
+This save frame stores information about ...
+
+| Field | Schema | Necessity | Description |
+| ----- | ------ | --------- | ----------- |
+| Param_ordinal | positive integer | Required | Parameter Key |
+| Param_tag | string | Required | Parameter Value |
+
+## Spectral_param  (Optional)
+
+This save frame stores information about ...
+
+| Field | Schema | Necessity | Description |
+| ----- | ------ | --------- | ----------- |
+| Dim | positive integer | Required | Dimension |
+| Parameter | string | Required | Parameter Key |
+| Value | string | Required | Parameter Value |
