@@ -1,6 +1,6 @@
 # NEX Converter (Optional)
 
-This save frame stores information about ...
+This save frame stores information about the software for converting to/from NEX.
 
 | Field | Schema | Necessity | Description |
 | ----- | ------ | --------- | ----------- |
@@ -16,7 +16,7 @@ This save frame stores information about ...
 
 ## Vendor (Optional) 
 
-This loop stores information about ...
+This loop stores information about the vendor who created the software.
 
 | Field | Schema | Necessity | Description |
 | ----- | ------ | --------- | ----------- |
@@ -26,7 +26,7 @@ This loop stores information about ...
 
 ## Task (Optional) 
 
-This loop stores information about ...
+This loop stores information about the tasks performed.
 
 | Field | Schema | Necessity | Description |
 | ----- | ------ | --------- | ----------- |
