@@ -8,4 +8,8 @@
       * [Experiment File](Experiment-Parameters#experiment-file-optional)
    * [Sample Schedule Analysis](Sample-Schedule-Analysis)
    * [NEX Converter](NEX-Converter)
+      * [Vendor](NEX-Converter#vendor)
+      * [Task](NEX-Converter#task)
    * [Schedule Generator](Schedule-Generator)
+      * [Vendor](Schedule-Generator#vendor)
+      * [Task](Schedule-Generator#task)
