@@ -1,6 +1,6 @@
 # Experiment Parameters (Optional)
 
-This save frame stores information about ...
+This save frame stores information about the details of an NMR experiment.
 
 | Field | Schema | Necessity | Description |
 | ----- | ------ | --------- | ----------- |
@@ -13,7 +13,7 @@ This save frame stores information about ...
 
 ## Experiment File (Optional)
 
-This loop stores information about ...
+This loop stores information about the digital files produced by a spectrometer.
 
 | Field | Schema | Necessity | Description |
 | ----- | ------ | --------- | ----------- |
@@ -30,7 +30,7 @@ This loop stores information about ...
 
 ## Schedule Table Data (Optional)
 
-This loop stores information about ...
+This loop stores information about order in which schedule parameters are present in the schedule file.
 
 | Field | Schema | Necessity | Description |
 | ----- | ------ | --------- | ----------- |
