@@ -12,7 +12,7 @@ This save frame stores information about ...
 
 ## Schedule Analysis (Required) 
 
-This loop stores information about ...
+This loop stores information about properties of the sample schedule.
 
 | Field | Schema | Necessity | Description |
 | ----- | ------ | --------- | ----------- |
