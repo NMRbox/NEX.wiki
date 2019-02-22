@@ -6,7 +6,7 @@ This save frame stores information about the software used to generate the sampl
 | ----- | ------ | --------- | ----------- |
 | Sf_category | FID_sampling | Required | NMR-STAR Save Frame Category |
 | ID | integer | Required | unique integer identifier |
-| Software_ID | date | Optional | unique integer identifier <BR>    Gryk notes.  Is ID optional?  |
+| Software_ID | integer | Optional | unique integer identifier <BR>    Gryk notes.  Is ID optional?  |
 | Software_name | string | Optional | common name of software <BR>  Gryk notes.  Name appears redundant to software save frame. |
 | Experiment_name | string | Required | arbitrary name of experiment |
 | NMR_spec_expt_ID | integer | Optional | experiment ID from spectrometer |
