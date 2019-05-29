@@ -36,8 +36,8 @@ This loop stores information about …
 
 | Field | Schema | Necessity | Description |
 | ----- | ------ | --------- | ----------- |
-| FID_ID | positive integer | Required | Unique Integer ID for each FID |
-| Proc_FID_ID | positive integer | Optional | Unique Integer ID for ?? |
+| FID_ID | positive integer | Required | Unique Integer ID for each FID - Implied FIDs are ordered from acquisition |
+| Proc_FID_ID | positive integer | Optional | Unique Integer ID for each FID after processing may reorder the FIDs |
 | Time_index_dimX | integer | Required | Time indel for dimensions. Multiply by FID_sampling_base->time_multiplier |
 | Phase_index_dimX | integer | Required | Phase indel for dimensions. Multiply by FID_sampling_base->phasee_multiplier |
 | AuxA_index | integer | Optional | Increment for Auxiliary axes |
