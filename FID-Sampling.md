@@ -14,7 +14,6 @@ This save frame stores information about the software used to generate the sampl
 | Layout_aux_dimension_count | positive integer | Optional | number of auxiliary dimensions |
 | Layout_hypercomplex_component_type | enum | Required | full, partial ? |
 | Layout_transient_type | enum | Required | uniform, non-uniform ? |
-| Expt_redfield_trick | enum | Required | ? |
 | FID_sampling_base | Loop | Required | table of key-value pairs for dimensions |
 | Schedule | Loop | Required | table of fids in schedule |
 | Gap_schedule | Loop | Optional | table of gap schedules for direct dimension |
