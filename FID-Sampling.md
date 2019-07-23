@@ -41,7 +41,7 @@ This loop stores information about …
 | FID_ID | positive integer | Required | Unique Integer ID for each FID - Implied FIDs are ordered from acquisition |
 | Proc_FID_ID | positive integer | Optional | Unique Integer ID for each FID after processing may reorder the FIDs |
 | Time_index_dimX | integer | Required | Time indel for dimensions. Multiply by FID_sampling_base->time_multiplier |
-| Phase_index_dimX | integer | Required | Phase indel for dimensions. Multiply by FID_sampling_base->phasee_multiplier |
+| Quadrature_index_dimX | integer | Required | Quadrature indel for dimensions. Multiply by FID_sampling_base->phasee_multiplier |
 | AuxA_index | integer | Optional | Increment for Auxiliary axes |
 | Transient_count | integer | Required | Number of repeated scans (transients) in this recorded FID |
 | FID_weight | float | Required | Arbitrary weighting of FID |
@@ -85,10 +85,10 @@ save_FID_sampling
          2         time_multiplier     0.000010         na 
          2         time_offset         0                na
          2         time_units          sec              na
-         2         phase_series_type   linear          ‘_Schedule.Phase_index_dim2’
-         2         phase_multiplier    90               na
-         2         phase_offset        0                na
-         2         phase_units         degree           na
+         2         quadrature_series_type   linear          ‘_Schedule.Phase_index_dim2’
+         2         quadrature_multiplier    90               na
+         2         quadrature_offset        0                na
+         2         quadrature_units         degree           na
 
     stop_
 
@@ -96,7 +96,7 @@ save_FID_sampling
 
         _Schedule.FID_ID                                                                                  
         _Schedule.Time_index_dim2
-        _Schedule.Phase_index_dim2                                                                        
+        _Schedule.Quadrature_index_dim2                                                                        
         _Schedule.Transient_count
         _Schedule.FID_weight
 
