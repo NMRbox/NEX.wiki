@@ -5,6 +5,8 @@ This save frame stores information about the software used to generate the sampl
 | Field | Schema | Necessity | Description |
 | ----- | ------ | --------- | ----------- |
 | Sf_category | FID_sampling | Required | NMR-STAR Save Frame Category |
+| NEX_format_version | float | Required | version number for this schema definition |
+| File_generated_date | date | Required | date that this file was generated |
 | ID | integer | Required | unique integer identifier (unique to save frame, typically 1)  |
 | Software_ID | integer | Optional | unique integer identifier <BR>    Gryk notes.  Is ID optional? Software which generates sampling schedule  |
 | Software_name | string | Optional | common name of software <BR>  Gryk notes.  Name appears redundant to software save frame. |
@@ -61,19 +63,16 @@ This loop stores information about data points in a FID with no data.
 ```
 save_FID_sampling
 
-    _FID_sampling.Sf_category              FID_sampling                                    
+    _FID_sampling.Sf_category              FID_sampling 
+    _FID_sampling.NEX_format_version	   0.7
+    _FID_sampling.File_generated_date	   2019-07-08                                   
     _FID_sampling.ID                       1     
     _FID_sampling.Software_ID		   2
     _FID_sampling.Software_name		'schedule generator'                          
-
-
     _FID_sampling.Experiment_name                          HN-HSQC
     _FID_sampling.Layout_dimension_count                   2                                                
     _FID_sampling.Layout_hypercomplex_component_type       full                                            
-    _FID_sampling.Layout_transient_type                    uniform                                         
-    _FID_sampling.Expt_quadrature_class                    na                                              
-    _FID_sampling.Expt_redfield_trick                      no                                             
- 
+    _FID_sampling.Layout_transient_type                    uniform    
 
     loop_            # Keep schedule base parameters and values in one loop.
 
