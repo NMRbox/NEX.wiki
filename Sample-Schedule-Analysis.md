@@ -4,10 +4,11 @@ This save frame stores information about ...
 
 | Field | Schema | Necessity | Description |
 | ----- | ------ | --------- | ----------- |
-| Sf_category | ? | Required | NMR-STAR Save Frame Category |
-| FID_sampling_ID | integer | Required | unique integer identifier |
-| Software_name | string | Optional | name of analysis software |
-| Software_ID | integer | Optional | unique integer identifier |
+| Sf_category | string | Required | NMR-STAR Save Frame Category |
+| ID | integer | Required | unique identifier |
+| FID_sampling_ID | integer | Required | Foreign Key to FID_sampling |
+| Software_name | enum | Optional | name of analysis software |
+| Software_ID | integer | Optional | foreign key to software |
 | Schedule Analysis | Loop | Required | Spectral Analysis Results |
 
 ## Schedule Analysis (Required) 
@@ -22,10 +23,11 @@ This loop stores information about properties of the sample schedule.
 ```
 save_sample_schedule_analysis
 	
-	_Sample_schedule_analysis.Sf_category           sample_schedule_analysis                                    
-	_Sample_schedule_analysis.FID_sampling_ID	       1
-      _Sample_schedule_analysis.Software_name         ’NEX converter’
-      _Sample_schedule_analysis.Software_ID            1
+    _Sample_schedule_analysis.Sf_category           sample_schedule_analysis     
+    _Sample_schedule_analysis.ID                    1                                
+    _Sample_schedule_analysis.FID_sampling_ID	    1
+    _Sample_schedule_analysis.Software_name         ’NEX converter’
+    _Sample_schedule_analysis.Software_ID           1
 			
 	loop_
 		_Schedule_analysis.Property
