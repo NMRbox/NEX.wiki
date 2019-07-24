@@ -1,10 +1,10 @@
-# NEX Converter (Optional)
+# Software (Optional)
 
 This save frame stores information about the software for converting to/from NEX.
 
 | Field | Schema | Necessity | Description |
 | ----- | ------ | --------- | ----------- |
-| Sf_category | ? | Required | NMR-STAR Save Frame Category |
+| Sf_category | string | Required | NMR-STAR Save Frame Category |
 | Type | string | Required | description of software converter |
 | ID | integer | Required | unique integer identifier |
 | Name | string | Optional | name of software converter
@@ -49,18 +49,50 @@ Text field used to report additional information relevant to the software.
 
     loop_                                                                                               
         _Vendor.Name                                                                                        
-        _Vendor.Address                                                                                     
-        _Vendor.Electronic_address                                                                                                                                                          
+        _Vendor.Address
+        _Vendor.Electronic_address                                                                                   
 
         'John - Example' 'Example.org' 'john@example.org' 
                                                 
     stop_                                                                                               
 
-    loop_                                                                                               
-        _Task.Task                                                                                                                                                                           
+    loop_
+           _Task.Task                                                                                                                
 
         'Convert NUS schedules into NMR-STAR standardized format' 
                                               
+    stop_                                                                                               
+
+save_
+
+##################################################
+save_schedule_generator
+
+    _Software.Sf_category                              software                                        
+    _Software.ID                                       2                                                 
+    _Software.Type                                    'schedule generator'                              
+    _Software.Name                                    'NUS schedule generator'                                               
+    _Software.Version                                  1.4                                               
+    _Software.DOI                                      na                                               
+    _Software.Details                                  
+;
+Text field used to report additional information relevant to the software.
+;                              
+
+    loop_                                                                                               
+        _Vendor.Name                                                                                        
+        _Vendor.Address                                                                                     
+        _Vendor.Electronic_address                                                                                  
+
+        'Mary - Example' 'Example.org' 'mary@example.org' 
+                                                                                    
+    stop_                                                                                               
+
+    loop_                                                                                               
+        _Task.Task                                                                                  
+
+        'Generate NUS scheudules'  
+                                                                                            
     stop_                                                                                               
 
 save_
