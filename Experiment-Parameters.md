@@ -4,12 +4,9 @@ This save frame stores information about the details of an NMR experiment.
 
 | Field | Schema | Necessity | Description |
 | ----- | ------ | --------- | ----------- |
-| Sf_category | ? | Required | NMR-STAR Save Frame Category |
+| Sf_category | string | Required | NMR-STAR Save Frame Category: NMR_spectrometer_expt |
 | ID | integer | Required | unique integer identifier |
 | Name | string | Required | arbitrary name |
-| NMR_experiment_file | Loop | Required | file information |
-| Schedule_table_data_org | Loop | Optional | Schedule information |
-| Spectral_param | Loop | Optional | Spectral instance information |
 
 ## Experiment File (Optional)
 
@@ -52,9 +49,9 @@ save_experiment_parameters          # This save frame is used to capture informa
                                     # specific to an experiment that uses the NUS
                                     # schedule defined above.
 			
-   _NMR_spec_expt.Sf_category		?	# added
-   _NMR_spec_expt.ID			1	# added
-   _NMR_spec_expt.Name			HNCO	# added
+   _NMR_spec_expt.Sf_category		NMR_spectrometer_expt	
+   _NMR_spec_expt.ID			1	
+   _NMR_spec_expt.Name			HNCO	
    
    loop
      _NMR_experiment_file.Name                     
